@@ -1,0 +1,16 @@
+
+{
+  "name": "twitter-pwa-scroller",
+  "version": "1.0.0",
+  "description": "An automated Twitter/X timeline fetcher using Playwright to bypass API limits and PWA caching.",
+  "main": "fetch.js",
+  "scripts": {
+    "start": "node fetch.js"
+  },
+  "keywords": ["twitter", "playwright", "scraper", "automation"],
+  "author": "Agang",
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "^1.40.0"
+  }
+}
